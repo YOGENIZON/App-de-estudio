@@ -1,0 +1,315 @@
+import '../models/pregunta.dart'; // Importa la definición de Pregunta
+
+final List<Pregunta> todasLasPreguntas = [
+  // REPASO DE OPERATORIA (primer parcial) - SELECCIÓN MÚLTIPLE
+  Pregunta(
+    enunciado: "Son los instrumentos que se utilizan para el acabado final de las paredes internas de las cavidades:",
+    respuestaCorrecta: "Azadones",
+    esVerdaderoFalso: false,
+    opcionesAdicionales: ["Cucharilla", "Cinceles", "Portaclamps"],
+  ),
+  Pregunta(
+    enunciado: "Las fresas se pueden dividirse en dos grupos según el método de la colocación del abrasivo de la punta activa:",
+    respuestaCorrecta: "Acero y Carbide",
+    esVerdaderoFalso: false,
+    opcionesAdicionales: ["Diamante y Carburo", "Cerámica y Metal", "Resina y Vidrio"],
+  ),
+  Pregunta(
+    enunciado: "Es el conjunto de términos específicos de una ciencia o arte, vocabulario técnico usado usados por individuos de una misma profesión como forma de comunicación:",
+    respuestaCorrecta: "Nomenclatura",
+    esVerdaderoFalso: false,
+    opcionesAdicionales: ["Terminología", "Jerga", "Diccionario"],
+  ),
+  Pregunta(
+    enunciado: "Paredes laterales de la cavidad que reciben el nombre de la cara del diente a la cual corresponde o de la cual están más próximas:",
+    respuestaCorrecta: "Circundantes",
+    esVerdaderoFalso: false,
+    opcionesAdicionales: ["De fondo", "Axiales", "Gingivales"],
+  ),
+  Pregunta(
+    enunciado: "Cavidades preparadas para caras proximales de los incisivos y caninos sin remoción del ángulo incisal:",
+    respuestaCorrecta: "Clase III",
+    esVerdaderoFalso: false,
+    opcionesAdicionales: ["Clase I", "Clase II", "Clase IV"],
+  ),
+  Pregunta(
+    enunciado: "Clasificación de las cavidades:",
+    respuestaCorrecta: "Según el número de caras del diente involucradas, la forma y extensión de la cavidad",
+    esVerdaderoFalso: false,
+    opcionesAdicionales: ["Según el material de restauración", "Según el diente afectado", "Según el color del diente"],
+  ),
+  Pregunta(
+    enunciado: "La clasificación de las cavidades según su finalidad:",
+    respuestaCorrecta: "Terapéuticas y Protéticas",
+    esVerdaderoFalso: false,
+    opcionesAdicionales: ["Preventivas y Estéticas", "Directas e Indirectas", "Simples y Complejas"],
+  ),
+  Pregunta(
+    enunciado: "Es el tratamiento biomecánico de las caries y otras lesiones del tejido duro del diente:",
+    respuestaCorrecta: "Cavidad Terapéutica",
+    esVerdaderoFalso: false,
+    opcionesAdicionales: ["Operatoria Dental", "Endodoncia", "Periodoncia"],
+  ),
+  Pregunta(
+    enunciado: "Los elementos principales del aislamiento absoluto:",
+    respuestaCorrecta: "Dique de goma, Perforadora del dique, Grapas, Arco de Young y Portaclamps",
+    esVerdaderoFalso: false,
+    opcionesAdicionales: ["Algodón, eyector y rollo de gasa", "Anestesia, espejo y sonda", "Fresas, turbina y contrangulo"],
+  ),
+  Pregunta(
+    enunciado: "Los instrumentos rotatorios pueden clasificarse según su modo de acción:",
+    respuestaCorrecta: "Desgaste y Corte",
+    esVerdaderoFalso: false,
+    opcionesAdicionales: ["Pulido y Limpieza", "Fricción y Calor", "Presión y Succión"],
+  ),
+  Pregunta(
+    enunciado: "Las utilizaciones de los instrumentos de mano son posición:",
+    respuestaCorrecta: "De escritura",
+    esVerdaderoFalso: false,
+    opcionesAdicionales: ["De presión", "De apoyo", "De palanca"],
+  ),
+  Pregunta(
+    enunciado: "Lesiones que se dan en las caras proximales de premolares y molares según Black:",
+    respuestaCorrecta: "Clase II",
+    esVerdaderoFalso: false,
+    opcionesAdicionales: ["Clase I", "Clase III", "Clase IV"],
+  ),
+  Pregunta(
+    enunciado: "Cavidades preparadas en las caras proximales de premolares y molares:",
+    respuestaCorrecta: "Clase II",
+    esVerdaderoFalso: false,
+    opcionesAdicionales: ["Clase I", "Clase III", "Clase IV"],
+  ),
+  Pregunta(
+    enunciado: "La utilización del único material que nos ayuda a detectar caries, nos ayuda a determinar si hay mediante:",
+    respuestaCorrecta: "Aplicación sobre la superficie",
+    esVerdaderoFalso: false,
+    opcionesAdicionales: ["Sondeo", "Radiografía", "Transiluminación"],
+  ),
+  Pregunta(
+    enunciado: "Instrumento escavado usado para remoción de tejido cariado:",
+    respuestaCorrecta: "Cucharilla",
+    esVerdaderoFalso: false,
+    opcionesAdicionales: ["Sonda", "Explorador", "Espátula"],
+  ),
+  Pregunta(
+    enunciado: "Dentro de los factores encontrados en el mecanismo de acción de los instrumentos rotatorios se encuentran:",
+    respuestaCorrecta: "Velocidad axial y periférica, torque, calor por fricción y refrigeración",
+    esVerdaderoFalso: false,
+    opcionesAdicionales: ["Material y diseño", "Tamaño y forma", "Presión y ángulo"],
+  ),
+  Pregunta(
+    enunciado: "Según la forma de las cavidades pueden clasificarse:",
+    respuestaCorrecta: "Intracoronarias, intraextracoronarias, extracoronarias parciales y extracoronarias totales",
+    esVerdaderoFalso: false,
+    opcionesAdicionales: ["Circulares, cuadradas y triangulares", "Superficiales y profundas", "Anteriores y posteriores"],
+  ),
+  Pregunta(
+    enunciado: "Formado por la unión de las paredes de la cavidad con la superficie externa:",
+    respuestaCorrecta: "Angulo Cavosuperficial",
+    esVerdaderoFalso: false,
+    opcionesAdicionales: ["Ángulo diedro", "Ángulo triedro", "Línea de unión"],
+  ),
+  Pregunta(
+    enunciado: "La separación entre la cavidad y el diente vecino para amalgama:",
+    respuestaCorrecta: "Simón (Black)",
+    esVerdaderoFalso: false,
+    opcionesAdicionales: ["Cuña", "Banda", "Matriz"],
+  ),
+  Pregunta(
+    enunciado: "Es el instrumento que se utiliza para llevar la grapa al diente:",
+    respuestaCorrecta: "Portaclamps",
+    esVerdaderoFalso: false,
+    opcionesAdicionales: ["Grapadora", "Pinza", "Extractor"],
+  ),
+  Pregunta(
+    enunciado: "Según el número de caras que abarca una cavidad se pueden clasificar:",
+    respuestaCorrecta: "Simples, complejas y compuestas",
+    esVerdaderoFalso: false,
+    opcionesAdicionales: ["Grandes, medianas y pequeñas", "Verticales, horizontales y oblicuas", "Redondas, cuadradas y triangulares"],
+  ),
+  Pregunta(
+    enunciado: "Los planos para determinar el sentido de inclinación y conseguir las denominaciones de las paredes:",
+    respuestaCorrecta: "Plano horizontal (vestíbulo-lingual) y Plano vertical (mesio-distal)",
+    esVerdaderoFalso: false,
+    opcionesAdicionales: ["Plano sagital y plano coronal", "Plano anterior y plano posterior", "Plano superior y plano inferior"],
+  ),
+  Pregunta(
+    enunciado: "Lesiones que se dan en el tercio gingival:",
+    respuestaCorrecta: "Clase V",
+    esVerdaderoFalso: false,
+    opcionesAdicionales: ["Clase I", "Clase II", "Clase III"],
+  ),
+  Pregunta(
+    enunciado: "La progresión de la caries en dentina está caracterizada en 2 areas según Studeman:",
+    respuestaCorrecta: "Dentina profunda infectada (no se remueve) y Dentina profunda afectada (se remueve)",
+    esVerdaderoFalso: false,
+    opcionesAdicionales: ["Caries superficial y profunda", "Lesión activa y detenida", "Infección y desmineralización"],
+  ),
+  Pregunta(
+    enunciado: "Su finalidad es promover la remoción de sus irregularidades y prismas de esmalte sin soporte fiable y frágiles, dejados por la incrementación inicial buscando mejor adaptación marginal posible entre el material restaurador y la estructura dentarias:",
+    respuestaCorrecta: "Bisel",
+    esVerdaderoFalso: false,
+    opcionesAdicionales: ["Pulido", "Contorneado", "Acabado"],
+  ),
+  Pregunta(
+    enunciado: "Black fue el primero en realizar:",
+    respuestaCorrecta: "Cavidades",
+    esVerdaderoFalso: false,
+    opcionesAdicionales: ["Restauraciones", "Diagnósticos", "Limpiezas"],
+  ),
+  Pregunta(
+    enunciado: "Parte de los instrumentos cortantes de mano:",
+    respuestaCorrecta: "Mango, Intermediario, hoja o punta activa",
+    esVerdaderoFalso: false,
+    opcionesAdicionales: ["Cuerpo, cabeza y cola", "Punta, vástago y base", "Mango, cuerpo y punta"],
+  ),
+  Pregunta(
+    enunciado: "Instrumento movido con aire que gira directamente manocontraangulada o angulado, existe con cabezas reducidas preparadas para acceder a zonas difíciles:",
+    respuestaCorrecta: "Contrangulo",
+    esVerdaderoFalso: false,
+    opcionesAdicionales: ["Turbina", "Micromotor", "Pieza de mano"],
+  ),
+  Pregunta(
+    enunciado: "Es el último paso del tiempo operatorio, es la remoción de detritos, dejados durante la instrumentación:",
+    respuestaCorrecta: "Lavado con solución desinfectante",
+    esVerdaderoFalso: false,
+    opcionesAdicionales: ["Secado", "Sellado", "Pulido"],
+  ),
+  Pregunta(
+    enunciado: "Área o superficie del diente en una preparación cavitaria abarca todo el tejido cariado y áreas susceptible a caries que serán restauradas:",
+    respuestaCorrecta: "Forma de Contorno",
+    esVerdaderoFalso: false,
+    opcionesAdicionales: ["Forma de Conveniencia", "Forma de Resistencia", "Forma de Retención"],
+  ),
+  Pregunta(
+    enunciado: "Es la dentina desmineralizada pero no infectada:",
+    respuestaCorrecta: "Dentina Afectada",
+    esVerdaderoFalso: false,
+    opcionesAdicionales: ["Dentina Infectada", "Dentina Terciaria", "Esclerosis Dentinaria"],
+  ),
+  Pregunta(
+    enunciado: "Las dos clasificaciones propuestas por Black:",
+    respuestaCorrecta: "Etiologia basada en puntos y fisuras y en zonas lisas caras difícil de higienizar y cavidades lisas",
+    esVerdaderoFalso: false,
+    opcionesAdicionales: ["Según su tamaño y ubicación", "Según su profundidad y extensión", "Según su forma y color"],
+  ),
+  Pregunta(
+    enunciado: "Instrumentos manuales usados para igualar y clivar el esmalte:",
+    respuestaCorrecta: "Cinceles",
+    esVerdaderoFalso: false,
+    opcionesAdicionales: ["Hachas", "Azadones", "Limadores"],
+  ),
+  Pregunta(
+    enunciado: "El mantenimiento de los instrumentos para un efectivo corte puede ser:",
+    respuestaCorrecta: "Afilado mecanico y Afilado manual",
+    esVerdaderoFalso: false,
+    opcionesAdicionales: ["Esterilización y Desinfección", "Lubricación y Limpieza", "Almacenamiento y Organización"],
+  ),
+  Pregunta(
+    enunciado: "Son los limites internos de la cavidad y se dividen en:",
+    respuestaCorrecta: "Paredes circundantes y Paredes de fondo",
+    esVerdaderoFalso: false,
+    opcionesAdicionales: ["Paredes axiales y paredes pulpares", "Paredes externas y paredes internas", "Paredes vestibulares y linguales"],
+  ),
+  Pregunta(
+    enunciado: "Línea de unión en la superficie externa:",
+    respuestaCorrecta: "Angulo Cavo Superficial",
+    esVerdaderoFalso: false,
+    opcionesAdicionales: ["Ángulo diedro", "Ángulo triedro", "Bisel"],
+  ),
+  Pregunta(
+    enunciado: "Tratamiento biomecánico de las caries y otras lesiones de los tejidos duros del diente de forma que la estructura permanente pueda recibir:",
+    respuestaCorrecta: "Cavidad Terapéutica",
+    esVerdaderoFalso: false,
+    opcionesAdicionales: ["Sellador", "Restauración", "Corona"],
+  ),
+  Pregunta(
+    enunciado: "En función de la extensión de las caries en la pared gingival se puede clasificar:",
+    respuestaCorrecta: "Supra, Yuxta y Subgingival",
+    esVerdaderoFalso: false,
+    opcionesAdicionales: ["Profunda, Media y Superficial", "Anterior, Posterior y Proximal", "Central, Lateral y Medial"],
+  ),
+
+  // REPASO DE OPERATORIA (primer parcial) - VERDADERO O FALSO
+  Pregunta(
+    enunciado: "La operatoria dental es el tratamiento biomecánico de las caries y otras lesiones del tejido duro del diente:",
+    respuestaCorrecta: "Falso", // La corrección decía "esa es definición de apertura", así que se marca Falso.
+    esVerdaderoFalso: true,
+  ),
+  Pregunta(
+    enunciado: "Uno de los principios de forma de contorno es que todo esmalte sin soporte dentinario debe ser removido o quedar sobre un material adhesivo como resina compuesta",
+    respuestaCorrecta: "Verdadero",
+    esVerdaderoFalso: true,
+  ),
+  Pregunta(
+    enunciado: "Estructura de refuerzo como crestas marginales aristas, vertientes se deben eliminar durante la preparación cavitaria:",
+    respuestaCorrecta: "Falso",
+    esVerdaderoFalso: true,
+  ),
+  Pregunta(
+    enunciado: "En caso de que la papila interdentaria este vicerada se indica su remoción quirúrgica con una cuña interproximal:",
+    respuestaCorrecta: "Verdadero",
+    esVerdaderoFalso: true,
+  ),
+  Pregunta(
+    enunciado: "La forma de resistencia se basa en principios mecánicos por movimientos mandibulares que dan origen a fuerzas que pueden provocar fracturas de las paredes cavitarias o desplazamiento del material:",
+    respuestaCorrecta: "Verdadero",
+    esVerdaderoFalso: true,
+  ),
+  Pregunta(
+    enunciado: "El ángulo axiopulpar debe ser reto para aumentar la concentración de esfuerzos y disminuir concentración de esfuerzo y provocar fracturas de material restaurador:",
+    respuestaCorrecta: "Falso",
+    esVerdaderoFalso: true,
+  ),
+  Pregunta(
+    enunciado: "La extensión de las caries se propaga como dos conos paralelos por la base:",
+    respuestaCorrecta: "Verdadero",
+    esVerdaderoFalso: true,
+  ),
+  Pregunta(
+    enunciado: "La estructura de esfuerzo debe preservarse:",
+    respuestaCorrecta: "Verdadero",
+    esVerdaderoFalso: true,
+  ),
+  Pregunta(
+    enunciado: "El esmalte remanente es ideal que este soportado por dentina sana:",
+    respuestaCorrecta: "Verdadero",
+    esVerdaderoFalso: true,
+  ),
+  Pregunta(
+    enunciado: "La papila interdental compromete la distancia biológica vertical (lados) horizontal por encima (supra) al mismo nivel yuxta, si está por debajo de la papila es sub:",
+    respuestaCorrecta: "Verdadero",
+    esVerdaderoFalso: true,
+  ),
+  Pregunta(
+    enunciado: "El acabado de las paredes y márgenes del esmalte es uno de los procedimientos con Black:",
+    respuestaCorrecta: "Verdadero",
+    esVerdaderoFalso: true,
+  ),
+  Pregunta(
+    enunciado: "La extensión de la caries se propaga como dos conos superpuestos:",
+    respuestaCorrecta: "Verdadero",
+    esVerdaderoFalso: true,
+  ),
+  Pregunta(
+    enunciado: "Dentro de las formas de contorno tenemos la edad del px:",
+    respuestaCorrecta: "Verdadero",
+    esVerdaderoFalso: true,
+  ),
+  Pregunta(
+    enunciado: "De los factores de forma de contorno es la separación entre los dientes y el área cervical, no restablece el espacio interdental cervical para la higienización y cepillado interproximal:",
+    respuestaCorrecta: "Falso",
+    esVerdaderoFalso: true,
+  ),
+  Pregunta(
+    enunciado: "Segu Mondelli la separación entre el diente vecino para amalgama",
+    respuestaCorrecta: "Falso",
+    esVerdaderoFalso: true,
+  ),
+  Pregunta(
+    enunciado: "Las restauraciones de resinas exigen restauraciones más espesas sin acabado marginal:",
+    respuestaCorrecta: "Falso",
+    esVerdaderoFalso: true,
+  ),
+];
